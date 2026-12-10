@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="514.999229pt" height="237.64016pt" viewBox="0 0 514.999229 237.64016" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T18:31:48.393953</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 237.64016 
+L 514.999229 237.64016 
+L 514.999229 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 52.421406 189.765938 
+L 498.821406 189.765938 
+L 498.821406 28.989937 
+L 52.421406 28.989937 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 52.421406 36.297937 
+L 430.07373 36.297937 
+L 430.07373 79.52836 
+L 52.421406 79.52836 
+z
+" clip-path="url(#paa35e141a3)" style="fill: #6686ad"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 430.07373 36.297937 
+L 430.726491 36.297937 
+L 430.726491 79.52836 
+L 430.07373 79.52836 
+z
+" clip-path="url(#paa35e141a3)" style="fill: #dc5252"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 52.421406 139.227515 
+L 396.33512 139.227515 
+L 396.33512 182.457938 
+L 52.421406 182.457938 
+z
+" clip-path="url(#paa35e141a3)" style="fill: #6686ad"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 396.33512 139.227515 
+L 430.726491 139.227515 
+L 430.726491 182.457938 
+L 396.33512 182.457938 
+z
+" clip-path="url(#paa35e141a3)" style="fill: #dc5252"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end" x="48.921406" y="62.092289" transform="rotate(-0 48.921406 62.092289)">Before</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end" x="48.921406" y="165.021867" transform="rotate(-0 48.921406 165.021867)">After</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="434.509542" y="60.948461" transform="rotate(-0 434.509542 60.948461)">0.17% fraud</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="434.509542" y="163.878039" transform="rotate(-0 434.509542 163.878039)">9.09% fraud</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="52.421406" y="222.600473" transform="rotate(-0 52.421406 222.600473)">344 original fraud samples + 19,558 synthetic = 19,902 fraud samples</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="52.421406" y="22.989938" transform="rotate(-0 52.421406 22.989938)">SMOTE planning example — 1:10 minority-to-majority</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paa35e141a3">
+   <rect x="52.421406" y="28.989938" width="446.4" height="160.776"/>
+  </clipPath>
+ </defs>
+</svg>

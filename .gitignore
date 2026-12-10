@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Data and trained artifacts (reproducible from scripts; never committed)
+data/raw/*
+data/processed/*
+data/evaluation/*
+!data/**/.gitkeep
+!data/raw/PROVENANCE.json
+models/*
+!models/.gitkeep
+experiments/**/runs/
+experiments/**/scores.npz
+experiments/*_console.log
+experiments/_smoke/
+experiments/**/run.log
+*.keras
+backend/*.db
+backend/*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Secrets
+.env
+kaggle.json
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+.claude/

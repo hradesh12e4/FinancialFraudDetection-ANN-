@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="528.12pt" height="311.517938pt" viewBox="0 0 528.12 311.517938" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T18:31:49.090824</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 311.517938 
+L 528.12 311.517938 
+L 528.12 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 12.96 119.634577 
+L 138.51 119.634577 
+L 138.51 90.103537 
+L 12.96 90.103537 
+z
+" style="fill: #f1f5f9; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="25.515" y="107.90437" transform="rotate(-0 25.515 107.90437)">Transaction</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 138.51 119.634577 
+L 264.06 119.634577 
+L 264.06 90.103537 
+L 138.51 90.103537 
+z
+" style="fill: #f1f5f9; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="151.065" y="107.90437" transform="rotate(-0 151.065 107.90437)">Amount</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 264.06 119.634577 
+L 389.61 119.634577 
+L 389.61 90.103537 
+L 264.06 90.103537 
+z
+" style="fill: #f1f5f9; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="276.615" y="107.90437" transform="rotate(-0 276.615 107.90437)">Risk score</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 389.61 119.634577 
+L 515.16 119.634577 
+L 515.16 90.103537 
+L 389.61 90.103537 
+z
+" style="fill: #f1f5f9; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="402.165" y="107.90437" transform="rotate(-0 402.165 107.90437)">Status</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 12.96 149.165617 
+L 138.51 149.165617 
+L 138.51 119.634577 
+L 12.96 119.634577 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="25.515" y="137.43541" transform="rotate(-0 25.515 137.43541)">TX1001</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 138.51 149.165617 
+L 264.06 149.165617 
+L 264.06 119.634577 
+L 138.51 119.634577 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="151.065" y="137.43541" transform="rotate(-0 151.065 137.43541)">€125</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 264.06 149.165617 
+L 389.61 149.165617 
+L 389.61 119.634577 
+L 264.06 119.634577 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="276.615" y="137.43541" transform="rotate(-0 276.615 137.43541)">2%</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 389.61 149.165617 
+L 515.16 149.165617 
+L 515.16 119.634577 
+L 389.61 119.634577 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #21976b" x="402.165" y="137.43541" transform="rotate(-0 402.165 137.43541)">Legitimate</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 12.96 178.696657 
+L 138.51 178.696657 
+L 138.51 149.165617 
+L 12.96 149.165617 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="25.515" y="166.96645" transform="rotate(-0 25.515 166.96645)">TX1002</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 138.51 178.696657 
+L 264.06 178.696657 
+L 264.06 149.165617 
+L 138.51 149.165617 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="151.065" y="166.96645" transform="rotate(-0 151.065 166.96645)">€850</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 264.06 178.696657 
+L 389.61 178.696657 
+L 389.61 149.165617 
+L 264.06 149.165617 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="276.615" y="166.96645" transform="rotate(-0 276.615 166.96645)">97%</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 389.61 178.696657 
+L 515.16 178.696657 
+L 515.16 149.165617 
+L 389.61 149.165617 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #dc5252" x="402.165" y="166.96645" transform="rotate(-0 402.165 166.96645)">Fraud alert</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 12.96 208.227697 
+L 138.51 208.227697 
+L 138.51 178.696657 
+L 12.96 178.696657 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="25.515" y="196.49749" transform="rotate(-0 25.515 196.49749)">TX1003</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 138.51 208.227697 
+L 264.06 208.227697 
+L 264.06 178.696657 
+L 138.51 178.696657 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="151.065" y="196.49749" transform="rotate(-0 151.065 196.49749)">€45</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 264.06 208.227697 
+L 389.61 208.227697 
+L 389.61 178.696657 
+L 264.06 178.696657 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="276.615" y="196.49749" transform="rotate(-0 276.615 196.49749)">1%</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 389.61 208.227697 
+L 515.16 208.227697 
+L 515.16 178.696657 
+L 389.61 178.696657 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #21976b" x="402.165" y="196.49749" transform="rotate(-0 402.165 196.49749)">Legitimate</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 12.96 237.758737 
+L 138.51 237.758737 
+L 138.51 208.227697 
+L 12.96 208.227697 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="25.515" y="226.02853" transform="rotate(-0 25.515 226.02853)">TX1004</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 138.51 237.758737 
+L 264.06 237.758737 
+L 264.06 208.227697 
+L 138.51 208.227697 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="151.065" y="226.02853" transform="rotate(-0 151.065 226.02853)">€450</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 264.06 237.758737 
+L 389.61 237.758737 
+L 389.61 208.227697 
+L 264.06 208.227697 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="276.615" y="226.02853" transform="rotate(-0 276.615 226.02853)">68%</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 389.61 237.758737 
+L 515.16 237.758737 
+L 515.16 208.227697 
+L 389.61 208.227697 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #d29438" x="402.165" y="226.02853" transform="rotate(-0 402.165 226.02853)">Review</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 12.96 267.289778 
+L 138.51 267.289778 
+L 138.51 237.758737 
+L 12.96 237.758737 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="25.515" y="255.55957" transform="rotate(-0 25.515 255.55957)">TX1005</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 138.51 267.289778 
+L 264.06 267.289778 
+L 264.06 237.758737 
+L 138.51 237.758737 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="151.065" y="255.55957" transform="rotate(-0 151.065 255.55957)">€75</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 264.06 267.289778 
+L 389.61 267.289778 
+L 389.61 237.758737 
+L 264.06 237.758737 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="276.615" y="255.55957" transform="rotate(-0 276.615 255.55957)">4%</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 389.61 267.289778 
+L 515.16 267.289778 
+L 515.16 237.758737 
+L 389.61 237.758737 
+z
+" style="fill: #ffffff; stroke: #e2e8f0; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #21976b" x="402.165" y="255.55957" transform="rotate(-0 402.165 255.55957)">Legitimate</text>
+    </g>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="17.982" y="58.835377" transform="rotate(-0 17.982 58.835377)">Transactions: 10,000</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #dc5252" x="203.796" y="58.835377" transform="rotate(-0 203.796 58.835377)">Flagged: 24</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="359.478" y="58.835377" transform="rotate(-0 359.478 58.835377)">Flagged rate: 0.24%</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64748b" x="12.96" y="290.740898" transform="rotate(-0 12.96 290.740898)">Simulated predictions and metadata; not measured model results.</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17243b" x="12.96" y="22.989937" transform="rotate(-0 12.96 22.989937)">Transaction Monitoring System — illustrative demo</text>
+   </g>
+  </g>
+ </g>
+</svg>
