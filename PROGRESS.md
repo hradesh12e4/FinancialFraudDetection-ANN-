@@ -74,5 +74,10 @@ writes; see `README.md` for the result tables.
 
 - Choose a code licence (none selected yet).
 - Write the final report and presentation.
-- Decide whether the default served model should be F (the configuration under study) or C (best
-  stratified test AP, most stable across seeds). The difference is inside the bootstrap intervals.
+
+## Decisions
+
+- **Default served model: `stratified-F` (kept, 2026-12-10).** F is the configuration the project set out
+  to build (ANN + SMOTE + validation-optimized threshold). Model C has a higher stratified test AP and is
+  more stable across seeds, but the difference is inside the bootstrap intervals. C remains selectable on
+  the Settings page.
