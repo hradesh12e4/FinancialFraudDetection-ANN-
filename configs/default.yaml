@@ -1,0 +1,74 @@
+# Primary experiment configuration. Every script reads this file (override with --config).
+seed: 42
+
+paths:
+  raw_csv: data/raw/creditcard.csv
+  processed_dir: data/processed
+  evaluation_dir: data/evaluation
+  experiments_dir: experiments
+  models_dir: models
+  figures_dir: docs/figures
+
+dataset:
+  # Expected statistics published on the Kaggle dataset page (mlg-ulb/creditcardfraud).
+  expected_rows: 284807
+  expected_fraud: 492
+  expected_columns: 31
+  target: Class
+  kaggle_slug: mlg-ulb/creditcardfraud
+  # Public copy of the same file used by the TensorFlow imbalanced-data tutorial.
+  mirror_url: https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv
+  # Filled after first verified download; acquisition fails if a later file differs.
+  sha256: 76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89
+
+preprocessing:
+  # Duplicate handling: drop exact duplicate rows (features + label) before splitting so
+  # identical records cannot appear in both training and evaluation splits.
+  drop_duplicates: true
+  # Amount is heavy-tailed: log1p then standardize. Time is standardized.
+  log_amount: true
+  scaler: robust   # robust | standard
+
+split:
+  strategy: stratified   # stratified | chronological
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+smote:
+  k_neighbors: 5
+  ratios: [0.01, 0.10, 0.50, 1.00]
+
+ann:
+  hidden_units: [128, 64, 32]
+  batch_norm: [true, true, false]
+  dropout: [0.3, 0.2, 0.0]
+  learning_rate: 0.001
+  batch_size: 256
+  max_epochs: 50
+  early_stopping_patience: 5
+  monitor: val_pr_auc
+  reduce_lr_patience: 2
+  reduce_lr_factor: 0.5
+  min_lr: 1.0e-5
+
+baselines:
+  logistic_regression:
+    max_iter: 2000
+    C: 1.0
+  random_forest:
+    n_estimators: 300
+    min_samples_leaf: 1
+    max_features: sqrt
+    n_jobs: -1
+
+threshold:
+  target_recall: 0.85
+  min_precision: 0.75
+  cost_fp: 1.0     # relative cost of a false alert (analyst review time)
+  cost_fn: 25.0    # relative cost of a missed fraud
+  # Default operating threshold strategy used for the deployed model.
+  deploy_strategy: max_f1   # max_f1 | target_recall | min_precision | min_cost
+
+calibration:
+  method: isotonic   # sigmoid | isotonic, fitted on a held-out half of validation

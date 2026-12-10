@@ -1,0 +1,24 @@
+{
+  "source": "https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv",
+  "kaggle_dataset": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
+  "file": "data/raw/creditcard.csv",
+  "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+  "bytes": 150828752,
+  "retrieved_utc": "2026-12-10T06:04:38+00:00",
+  "license": "Database Contents License (DbCL) v1.0, as listed on the Kaggle dataset page",
+  "citation": "Dal Pozzolo et al., Calibrating Probability with Undersampling for Unbalanced Classification, IEEE SSCI 2015 (ULB Machine Learning Group and Worldline)",
+  "validation": {
+    "rows": 284807,
+    "columns": 31,
+    "fraud": 492,
+    "legitimate": 284315,
+    "fraud_rate_pct": 0.1727,
+    "missing_values": 0,
+    "duplicate_rows": 1081,
+    "time_range_seconds": [
+      0.0,
+      172792.0
+    ],
+    "matches_expected": true
+  }
+}
